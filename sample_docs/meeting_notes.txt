@@ -1,0 +1,36 @@
+Weekly Engineering Meeting - March 15, 2024
+
+Attendees:
+- Bob Johnson (CTO)
+- Sarah Wilson (Project Manager)
+- Mike Chen (Lead Developer)
+- Dr. Lisa Park (Data Scientist)
+- Alex Thompson (DevOps Engineer)
+
+Agenda Items:
+
+1. Project Alpha Progress Update
+   - Chatbot training data collection: 80% complete
+   - API integration with CRM: In progress, some authentication issues
+   - Performance testing: Scheduled for next week
+   - Action: Mike to resolve CRM auth issues by Friday
+
+2. Infrastructure Scaling
+   - Current server load at 85% capacity
+   - Planning to add 3 more AWS instances
+   - Migration to Kubernetes cluster approved
+   - Action: Alex to prepare migration plan
+
+3. Security Audit Results
+   - External audit completed by CyberSec Inc.
+   - 2 critical vulnerabilities found and patched
+   - SSL certificate renewal needed by April 1st
+   - Action: Security team to implement additional monitoring
+
+4. Q2 Roadmap Planning
+   - CloudStorage Pro 3.0 features discussion
+   - Customer feedback integration priority
+   - New hire planning: 2 frontend developers needed
+   - Budget allocation for AI research team
+
+Next Meeting: March 22, 2024

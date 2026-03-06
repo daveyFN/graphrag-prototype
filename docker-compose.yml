@@ -1,0 +1,19 @@
+services:
+  graphrag:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - WORKING_DIR=/data/lightrag_working
+      - PARSER_OUTPUT_DIR=/data/parser_output
+      - ENABLE_MINERU=false
+    volumes:
+      - graphrag_data:/data/lightrag_working
+      - parser_output:/data/parser_output
+    restart: unless-stopped
+
+volumes:
+  graphrag_data:
+  parser_output:

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.git/
+.env
+lightrag_working/
+chroma_db/
+demo_chroma_simple/
+test_real_chroma/
+temp/
+*.pdf
+extracted_text.txt
+graph_visualization.html
+lib/

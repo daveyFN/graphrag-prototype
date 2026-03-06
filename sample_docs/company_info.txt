@@ -1,0 +1,22 @@
+TechCorp Inc. - Company Overview
+
+Founded: 2020
+Location: San Francisco, California
+CEO: Jane Smith
+CTO: Bob Johnson
+Employees: 150
+
+Products:
+- CloudStorage Pro: Enterprise cloud storage solution
+- DataAnalyzer: Business intelligence platform
+- SecureComm: Encrypted messaging application
+
+Recent News:
+- Q4 2023: Raised $50M Series B funding led by Venture Partners
+- January 2024: Acquired StartupX for their AI technology
+- March 2024: Launched CloudStorage Pro 2.0 with advanced security features
+
+Key Partnerships:
+- Microsoft Azure: Cloud infrastructure partner
+- Google Cloud: Data analytics integration
+- Amazon Web Services: Backup and disaster recovery

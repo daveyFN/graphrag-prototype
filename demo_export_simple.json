@@ -1,0 +1,48 @@
+{
+  "stats": {
+    "documents": 2,
+    "entities": 0,
+    "collections": [
+      "documents",
+      "entities"
+    ],
+    "chroma_path": "demo_chroma_simple"
+  },
+  "documents": {
+    "ids": [
+      "text_3ce7d8bc_chunk_0",
+      "text_5e15a1fe_chunk_0"
+    ],
+    "documents": [
+      "TechCorp Inc. - Company Overview Founded: 2020 Location: San Francisco, California CEO: Jane Smith CTO: Bob Johnson Employees: 150 Products: - CloudStorage Pro: Enterprise cloud storage solution - DataAnalyzer: Business intelligence platform - SecureComm: Encrypted messaging application Recent News: - Q4 2023: Raised $50M Series B funding led by Venture Partners - January 2024: Acquired StartupX for their AI technology - March 2024: Launched CloudStorage Pro 2.0 with advanced security features Key Partnerships: - Microsoft Azure: Cloud infrastructure partner - Google Cloud: Data analytics integration - Amazon Web Services: Backup and disaster recovery",
+      "Project Alpha - AI-Powered Customer Support Project Manager: Sarah Wilson Lead Developer: Mike Chen Data Scientist: Dr. Lisa Park Timeline: 6 months (January 2024 - June 2024) Budget: $300,000 Objectives: 1. Develop AI chatbot for customer support 2. Integrate with existing CRM system 3. Reduce support ticket volume by 40% 4. Improve customer satisfaction scores Technology Stack: - Frontend: React.js, TypeScript - Backend: Python, FastAPI - AI/ML: OpenAI GPT-4, LangChain - Database: PostgreSQL, Redis - Deployment: Docker, Kubernetes, AWS Key Milestones: - Phase 1: Requirements gathering and system design - Phase 2: Core chatbot development and training - Phase 3: Integration with CRM and testing - Phase 4: Production deployment and monitoring"
+    ],
+    "metadatas": [
+      {
+        "doc_type": "text",
+        "chunk_index": 0,
+        "file_path": "sample_docs/company_info.txt",
+        "created_at": 1771891293.685293,
+        "total_chunks": 1,
+        "parent_doc_id": "text_3ce7d8bc",
+        "lines": 1,
+        "file_size": 663
+      },
+      {
+        "chunk_index": 0,
+        "total_chunks": 1,
+        "doc_type": "text",
+        "lines": 1,
+        "file_path": "sample_docs/project_alpha.txt",
+        "file_size": 756,
+        "parent_doc_id": "text_5e15a1fe",
+        "created_at": 1771891293.6857088
+      }
+    ]
+  },
+  "entities": {
+    "ids": [],
+    "documents": [],
+    "metadatas": []
+  }
+}
